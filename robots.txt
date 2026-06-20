@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://text-utility.sarkariworld.com
+Sitemap: https://text-utility.sarkariworld.com/sitemap.xml
